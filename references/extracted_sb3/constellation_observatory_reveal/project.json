@@ -1,0 +1,3270 @@
+{
+  "targets": [
+    {
+      "isStage": true,
+      "name": "Stage",
+      "variables": {},
+      "lists": {},
+      "broadcasts": {},
+      "blocks": {},
+      "comments": {},
+      "currentCostume": 0,
+      "costumes": [
+        {
+          "assetId": "a511e2807b368503d761b373076d9942",
+          "name": "背景1",
+          "bitmapResolution": 1,
+          "md5ext": "a511e2807b368503d761b373076d9942.svg",
+          "dataFormat": "svg",
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ],
+      "sounds": [],
+      "volume": 100,
+      "layerOrder": 0,
+      "tempo": 60,
+      "videoTransparency": 50,
+      "videoState": "on",
+      "textToSpeechLanguage": null
+    },
+    {
+      "isStage": false,
+      "name": "星星与延迟连线",
+      "variables": {
+        "var_亮星x": [
+          "亮星x",
+          0
+        ],
+        "var_亮星y": [
+          "亮星y",
+          0
+        ],
+        "var_星序号": [
+          "星序号",
+          1
+        ]
+      },
+      "lists": {
+        "list_星x列表": [
+          "星x列表",
+          []
+        ],
+        "list_星y列表": [
+          "星y列表",
+          []
+        ]
+      },
+      "broadcasts": {},
+      "blocks": {
+        "event-whenflagclicked_0001": {
+          "opcode": "event_whenflagclicked",
+          "next": "looks-hide_0002",
+          "parent": null,
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 60,
+          "y": 60
+        },
+        "looks-hide_0002": {
+          "opcode": "looks_hide",
+          "next": "pen-clear_0003",
+          "parent": "event-whenflagclicked_0001",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "pen-clear_0003": {
+          "opcode": "pen_clear",
+          "next": "data-deleteoflist_0004",
+          "parent": "looks-hide_0002",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-deleteoflist_0004": {
+          "opcode": "data_deleteoflist",
+          "next": "data-deleteoflist_0005",
+          "parent": "pen-clear_0003",
+          "inputs": {
+            "INDEX": [
+              1,
+              [
+                10,
+                "all"
+              ]
+            ]
+          },
+          "fields": {
+            "LIST": [
+              "星x列表",
+              "list_星x列表"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-deleteoflist_0005": {
+          "opcode": "data_deleteoflist",
+          "next": "looks-seteffectto_0006",
+          "parent": "data-deleteoflist_0004",
+          "inputs": {
+            "INDEX": [
+              1,
+              [
+                10,
+                "all"
+              ]
+            ]
+          },
+          "fields": {
+            "LIST": [
+              "星y列表",
+              "list_星y列表"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "looks-seteffectto_0006": {
+          "opcode": "looks_seteffectto",
+          "next": "control-repeat_0007",
+          "parent": "data-deleteoflist_0005",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                4,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "EFFECT": [
+              "GHOST",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "control-repeat_0007": {
+          "opcode": "control_repeat",
+          "next": "looks-switchcostumeto_0019",
+          "parent": "looks-seteffectto_0006",
+          "inputs": {
+            "TIMES": [
+              1,
+              [
+                4,
+                "70"
+              ]
+            ],
+            "SUBSTACK": [
+              2,
+              "looks-switchcostumeto_0008"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "looks-switchcostumeto_0008": {
+          "opcode": "looks_switchcostumeto",
+          "next": "motion-gotoxy_0012",
+          "parent": "control-repeat_0007",
+          "inputs": {
+            "COSTUME": [
+              1,
+              "costume-menu_0009"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "costume-menu_0009": {
+          "opcode": "looks_costume",
+          "next": null,
+          "parent": "looks-switchcostumeto_0008",
+          "inputs": {},
+          "fields": {
+            "COSTUME": [
+              "小星",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "operator-random_0010": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "motion-gotoxy_0012",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "-220"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "220"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "operator-random_0011": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "motion-gotoxy_0012",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "-135"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "145"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "motion-gotoxy_0012": {
+          "opcode": "motion_gotoxy",
+          "next": "looks-setsizeto_0014",
+          "parent": "looks-switchcostumeto_0008",
+          "inputs": {
+            "X": [
+              3,
+              "operator-random_0010",
+              [
+                4,
+                ""
+              ]
+            ],
+            "Y": [
+              3,
+              "operator-random_0011",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "operator-random_0013": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "looks-setsizeto_0014",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "20"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "55"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "looks-setsizeto_0014": {
+          "opcode": "looks_setsizeto",
+          "next": "looks-seteffectto_0016",
+          "parent": "motion-gotoxy_0012",
+          "inputs": {
+            "SIZE": [
+              3,
+              "operator-random_0013",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "operator-random_0015": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "looks-seteffectto_0016",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "20"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "75"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "looks-seteffectto_0016": {
+          "opcode": "looks_seteffectto",
+          "next": "control-create-clone-of_0017",
+          "parent": "looks-setsizeto_0014",
+          "inputs": {
+            "VALUE": [
+              3,
+              "operator-random_0015",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "EFFECT": [
+              "GHOST",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "control-create-clone-of_0017": {
+          "opcode": "control_create_clone_of",
+          "next": null,
+          "parent": "looks-seteffectto_0016",
+          "inputs": {
+            "CLONE_OPTION": [
+              1,
+              "clone-menu_0018"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "clone-menu_0018": {
+          "opcode": "control_create_clone_of_menu",
+          "next": null,
+          "parent": "control-create-clone-of_0017",
+          "inputs": {},
+          "fields": {
+            "CLONE_OPTION": [
+              "_myself_",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "looks-switchcostumeto_0019": {
+          "opcode": "looks_switchcostumeto",
+          "next": "data-setvariableto_0022",
+          "parent": "control-repeat_0007",
+          "inputs": {
+            "COSTUME": [
+              1,
+              "costume-menu_0020"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "costume-menu_0020": {
+          "opcode": "looks_costume",
+          "next": null,
+          "parent": "looks-switchcostumeto_0019",
+          "inputs": {},
+          "fields": {
+            "COSTUME": [
+              "亮星",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "operator-random_0021": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "data-setvariableto_0022",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "-170"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "-134"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-setvariableto_0022": {
+          "opcode": "data_setvariableto",
+          "next": "data-setvariableto_0024",
+          "parent": "looks-switchcostumeto_0019",
+          "inputs": {
+            "VALUE": [
+              3,
+              "operator-random_0021",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "亮星x",
+              "var_亮星x"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "operator-random_0023": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "data-setvariableto_0024",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "68"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "96"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-setvariableto_0024": {
+          "opcode": "data_setvariableto",
+          "next": "data-addtolist_0025",
+          "parent": "data-setvariableto_0022",
+          "inputs": {
+            "VALUE": [
+              3,
+              "operator-random_0023",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "亮星y",
+              "var_亮星y"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-addtolist_0025": {
+          "opcode": "data_addtolist",
+          "next": "data-addtolist_0026",
+          "parent": "data-setvariableto_0024",
+          "inputs": {
+            "ITEM": [
+              3,
+              [
+                12,
+                "亮星x",
+                "var_亮星x"
+              ],
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "LIST": [
+              "星x列表",
+              "list_星x列表"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-addtolist_0026": {
+          "opcode": "data_addtolist",
+          "next": "motion-gotoxy_0027",
+          "parent": "data-addtolist_0025",
+          "inputs": {
+            "ITEM": [
+              3,
+              [
+                12,
+                "亮星y",
+                "var_亮星y"
+              ],
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "LIST": [
+              "星y列表",
+              "list_星y列表"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "motion-gotoxy_0027": {
+          "opcode": "motion_gotoxy",
+          "next": "looks-setsizeto_0029",
+          "parent": "data-addtolist_0026",
+          "inputs": {
+            "X": [
+              3,
+              [
+                12,
+                "亮星x",
+                "var_亮星x"
+              ],
+              [
+                4,
+                ""
+              ]
+            ],
+            "Y": [
+              3,
+              [
+                12,
+                "亮星y",
+                "var_亮星y"
+              ],
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "operator-random_0028": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "looks-setsizeto_0029",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "76"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "124"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "looks-setsizeto_0029": {
+          "opcode": "looks_setsizeto",
+          "next": "looks-seteffectto_0031",
+          "parent": "motion-gotoxy_0027",
+          "inputs": {
+            "SIZE": [
+              3,
+              "operator-random_0028",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "operator-random_0030": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "looks-seteffectto_0031",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "0"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "18"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "looks-seteffectto_0031": {
+          "opcode": "looks_seteffectto",
+          "next": "control-create-clone-of_0032",
+          "parent": "looks-setsizeto_0029",
+          "inputs": {
+            "VALUE": [
+              3,
+              "operator-random_0030",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "EFFECT": [
+              "GHOST",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "control-create-clone-of_0032": {
+          "opcode": "control_create_clone_of",
+          "next": "control-wait_0034",
+          "parent": "looks-seteffectto_0031",
+          "inputs": {
+            "CLONE_OPTION": [
+              1,
+              "clone-menu_0033"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "clone-menu_0033": {
+          "opcode": "control_create_clone_of_menu",
+          "next": null,
+          "parent": "control-create-clone-of_0032",
+          "inputs": {},
+          "fields": {
+            "CLONE_OPTION": [
+              "_myself_",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "control-wait_0034": {
+          "opcode": "control_wait",
+          "next": "looks-switchcostumeto_0035",
+          "parent": "control-create-clone-of_0032",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                4,
+                "0.18"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "looks-switchcostumeto_0035": {
+          "opcode": "looks_switchcostumeto",
+          "next": "data-setvariableto_0038",
+          "parent": "control-wait_0034",
+          "inputs": {
+            "COSTUME": [
+              1,
+              "costume-menu_0036"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "costume-menu_0036": {
+          "opcode": "looks_costume",
+          "next": null,
+          "parent": "looks-switchcostumeto_0035",
+          "inputs": {},
+          "fields": {
+            "COSTUME": [
+              "亮星",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "operator-random_0037": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "data-setvariableto_0038",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "-108"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "-72"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-setvariableto_0038": {
+          "opcode": "data_setvariableto",
+          "next": "data-setvariableto_0040",
+          "parent": "looks-switchcostumeto_0035",
+          "inputs": {
+            "VALUE": [
+              3,
+              "operator-random_0037",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "亮星x",
+              "var_亮星x"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "operator-random_0039": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "data-setvariableto_0040",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "108"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "136"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-setvariableto_0040": {
+          "opcode": "data_setvariableto",
+          "next": "data-addtolist_0041",
+          "parent": "data-setvariableto_0038",
+          "inputs": {
+            "VALUE": [
+              3,
+              "operator-random_0039",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "亮星y",
+              "var_亮星y"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-addtolist_0041": {
+          "opcode": "data_addtolist",
+          "next": "data-addtolist_0042",
+          "parent": "data-setvariableto_0040",
+          "inputs": {
+            "ITEM": [
+              3,
+              [
+                12,
+                "亮星x",
+                "var_亮星x"
+              ],
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "LIST": [
+              "星x列表",
+              "list_星x列表"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-addtolist_0042": {
+          "opcode": "data_addtolist",
+          "next": "motion-gotoxy_0043",
+          "parent": "data-addtolist_0041",
+          "inputs": {
+            "ITEM": [
+              3,
+              [
+                12,
+                "亮星y",
+                "var_亮星y"
+              ],
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "LIST": [
+              "星y列表",
+              "list_星y列表"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "motion-gotoxy_0043": {
+          "opcode": "motion_gotoxy",
+          "next": "looks-setsizeto_0045",
+          "parent": "data-addtolist_0042",
+          "inputs": {
+            "X": [
+              3,
+              [
+                12,
+                "亮星x",
+                "var_亮星x"
+              ],
+              [
+                4,
+                ""
+              ]
+            ],
+            "Y": [
+              3,
+              [
+                12,
+                "亮星y",
+                "var_亮星y"
+              ],
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "operator-random_0044": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "looks-setsizeto_0045",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "76"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "124"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "looks-setsizeto_0045": {
+          "opcode": "looks_setsizeto",
+          "next": "looks-seteffectto_0047",
+          "parent": "motion-gotoxy_0043",
+          "inputs": {
+            "SIZE": [
+              3,
+              "operator-random_0044",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "operator-random_0046": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "looks-seteffectto_0047",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "0"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "18"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "looks-seteffectto_0047": {
+          "opcode": "looks_seteffectto",
+          "next": "control-create-clone-of_0048",
+          "parent": "looks-setsizeto_0045",
+          "inputs": {
+            "VALUE": [
+              3,
+              "operator-random_0046",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "EFFECT": [
+              "GHOST",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "control-create-clone-of_0048": {
+          "opcode": "control_create_clone_of",
+          "next": "control-wait_0050",
+          "parent": "looks-seteffectto_0047",
+          "inputs": {
+            "CLONE_OPTION": [
+              1,
+              "clone-menu_0049"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "clone-menu_0049": {
+          "opcode": "control_create_clone_of_menu",
+          "next": null,
+          "parent": "control-create-clone-of_0048",
+          "inputs": {},
+          "fields": {
+            "CLONE_OPTION": [
+              "_myself_",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "control-wait_0050": {
+          "opcode": "control_wait",
+          "next": "looks-switchcostumeto_0051",
+          "parent": "control-create-clone-of_0048",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                4,
+                "0.18"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "looks-switchcostumeto_0051": {
+          "opcode": "looks_switchcostumeto",
+          "next": "data-setvariableto_0054",
+          "parent": "control-wait_0050",
+          "inputs": {
+            "COSTUME": [
+              1,
+              "costume-menu_0052"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "costume-menu_0052": {
+          "opcode": "looks_costume",
+          "next": null,
+          "parent": "looks-switchcostumeto_0051",
+          "inputs": {},
+          "fields": {
+            "COSTUME": [
+              "亮星",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "operator-random_0053": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "data-setvariableto_0054",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "-46"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "-10"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-setvariableto_0054": {
+          "opcode": "data_setvariableto",
+          "next": "data-setvariableto_0056",
+          "parent": "looks-switchcostumeto_0051",
+          "inputs": {
+            "VALUE": [
+              3,
+              "operator-random_0053",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "亮星x",
+              "var_亮星x"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "operator-random_0055": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "data-setvariableto_0056",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "60"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "88"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-setvariableto_0056": {
+          "opcode": "data_setvariableto",
+          "next": "data-addtolist_0057",
+          "parent": "data-setvariableto_0054",
+          "inputs": {
+            "VALUE": [
+              3,
+              "operator-random_0055",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "亮星y",
+              "var_亮星y"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-addtolist_0057": {
+          "opcode": "data_addtolist",
+          "next": "data-addtolist_0058",
+          "parent": "data-setvariableto_0056",
+          "inputs": {
+            "ITEM": [
+              3,
+              [
+                12,
+                "亮星x",
+                "var_亮星x"
+              ],
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "LIST": [
+              "星x列表",
+              "list_星x列表"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-addtolist_0058": {
+          "opcode": "data_addtolist",
+          "next": "motion-gotoxy_0059",
+          "parent": "data-addtolist_0057",
+          "inputs": {
+            "ITEM": [
+              3,
+              [
+                12,
+                "亮星y",
+                "var_亮星y"
+              ],
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "LIST": [
+              "星y列表",
+              "list_星y列表"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "motion-gotoxy_0059": {
+          "opcode": "motion_gotoxy",
+          "next": "looks-setsizeto_0061",
+          "parent": "data-addtolist_0058",
+          "inputs": {
+            "X": [
+              3,
+              [
+                12,
+                "亮星x",
+                "var_亮星x"
+              ],
+              [
+                4,
+                ""
+              ]
+            ],
+            "Y": [
+              3,
+              [
+                12,
+                "亮星y",
+                "var_亮星y"
+              ],
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "operator-random_0060": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "looks-setsizeto_0061",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "76"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "124"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "looks-setsizeto_0061": {
+          "opcode": "looks_setsizeto",
+          "next": "looks-seteffectto_0063",
+          "parent": "motion-gotoxy_0059",
+          "inputs": {
+            "SIZE": [
+              3,
+              "operator-random_0060",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "operator-random_0062": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "looks-seteffectto_0063",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "0"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "18"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "looks-seteffectto_0063": {
+          "opcode": "looks_seteffectto",
+          "next": "control-create-clone-of_0064",
+          "parent": "looks-setsizeto_0061",
+          "inputs": {
+            "VALUE": [
+              3,
+              "operator-random_0062",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "EFFECT": [
+              "GHOST",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "control-create-clone-of_0064": {
+          "opcode": "control_create_clone_of",
+          "next": "control-wait_0066",
+          "parent": "looks-seteffectto_0063",
+          "inputs": {
+            "CLONE_OPTION": [
+              1,
+              "clone-menu_0065"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "clone-menu_0065": {
+          "opcode": "control_create_clone_of_menu",
+          "next": null,
+          "parent": "control-create-clone-of_0064",
+          "inputs": {},
+          "fields": {
+            "CLONE_OPTION": [
+              "_myself_",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "control-wait_0066": {
+          "opcode": "control_wait",
+          "next": "looks-switchcostumeto_0067",
+          "parent": "control-create-clone-of_0064",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                4,
+                "0.18"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "looks-switchcostumeto_0067": {
+          "opcode": "looks_switchcostumeto",
+          "next": "data-setvariableto_0070",
+          "parent": "control-wait_0066",
+          "inputs": {
+            "COSTUME": [
+              1,
+              "costume-menu_0068"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "costume-menu_0068": {
+          "opcode": "looks_costume",
+          "next": null,
+          "parent": "looks-switchcostumeto_0067",
+          "inputs": {},
+          "fields": {
+            "COSTUME": [
+              "亮星",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "operator-random_0069": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "data-setvariableto_0070",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "20"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "56"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-setvariableto_0070": {
+          "opcode": "data_setvariableto",
+          "next": "data-setvariableto_0072",
+          "parent": "looks-switchcostumeto_0067",
+          "inputs": {
+            "VALUE": [
+              3,
+              "operator-random_0069",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "亮星x",
+              "var_亮星x"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "operator-random_0071": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "data-setvariableto_0072",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "118"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "146"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-setvariableto_0072": {
+          "opcode": "data_setvariableto",
+          "next": "data-addtolist_0073",
+          "parent": "data-setvariableto_0070",
+          "inputs": {
+            "VALUE": [
+              3,
+              "operator-random_0071",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "亮星y",
+              "var_亮星y"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-addtolist_0073": {
+          "opcode": "data_addtolist",
+          "next": "data-addtolist_0074",
+          "parent": "data-setvariableto_0072",
+          "inputs": {
+            "ITEM": [
+              3,
+              [
+                12,
+                "亮星x",
+                "var_亮星x"
+              ],
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "LIST": [
+              "星x列表",
+              "list_星x列表"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-addtolist_0074": {
+          "opcode": "data_addtolist",
+          "next": "motion-gotoxy_0075",
+          "parent": "data-addtolist_0073",
+          "inputs": {
+            "ITEM": [
+              3,
+              [
+                12,
+                "亮星y",
+                "var_亮星y"
+              ],
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "LIST": [
+              "星y列表",
+              "list_星y列表"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "motion-gotoxy_0075": {
+          "opcode": "motion_gotoxy",
+          "next": "looks-setsizeto_0077",
+          "parent": "data-addtolist_0074",
+          "inputs": {
+            "X": [
+              3,
+              [
+                12,
+                "亮星x",
+                "var_亮星x"
+              ],
+              [
+                4,
+                ""
+              ]
+            ],
+            "Y": [
+              3,
+              [
+                12,
+                "亮星y",
+                "var_亮星y"
+              ],
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "operator-random_0076": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "looks-setsizeto_0077",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "76"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "124"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "looks-setsizeto_0077": {
+          "opcode": "looks_setsizeto",
+          "next": "looks-seteffectto_0079",
+          "parent": "motion-gotoxy_0075",
+          "inputs": {
+            "SIZE": [
+              3,
+              "operator-random_0076",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "operator-random_0078": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "looks-seteffectto_0079",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "0"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "18"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "looks-seteffectto_0079": {
+          "opcode": "looks_seteffectto",
+          "next": "control-create-clone-of_0080",
+          "parent": "looks-setsizeto_0077",
+          "inputs": {
+            "VALUE": [
+              3,
+              "operator-random_0078",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "EFFECT": [
+              "GHOST",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "control-create-clone-of_0080": {
+          "opcode": "control_create_clone_of",
+          "next": "control-wait_0082",
+          "parent": "looks-seteffectto_0079",
+          "inputs": {
+            "CLONE_OPTION": [
+              1,
+              "clone-menu_0081"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "clone-menu_0081": {
+          "opcode": "control_create_clone_of_menu",
+          "next": null,
+          "parent": "control-create-clone-of_0080",
+          "inputs": {},
+          "fields": {
+            "CLONE_OPTION": [
+              "_myself_",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "control-wait_0082": {
+          "opcode": "control_wait",
+          "next": "looks-switchcostumeto_0083",
+          "parent": "control-create-clone-of_0080",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                4,
+                "0.18"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "looks-switchcostumeto_0083": {
+          "opcode": "looks_switchcostumeto",
+          "next": "data-setvariableto_0086",
+          "parent": "control-wait_0082",
+          "inputs": {
+            "COSTUME": [
+              1,
+              "costume-menu_0084"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "costume-menu_0084": {
+          "opcode": "looks_costume",
+          "next": null,
+          "parent": "looks-switchcostumeto_0083",
+          "inputs": {},
+          "fields": {
+            "COSTUME": [
+              "亮星",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "operator-random_0085": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "data-setvariableto_0086",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "87"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "123"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-setvariableto_0086": {
+          "opcode": "data_setvariableto",
+          "next": "data-setvariableto_0088",
+          "parent": "looks-switchcostumeto_0083",
+          "inputs": {
+            "VALUE": [
+              3,
+              "operator-random_0085",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "亮星x",
+              "var_亮星x"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "operator-random_0087": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "data-setvariableto_0088",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "58"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "86"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-setvariableto_0088": {
+          "opcode": "data_setvariableto",
+          "next": "data-addtolist_0089",
+          "parent": "data-setvariableto_0086",
+          "inputs": {
+            "VALUE": [
+              3,
+              "operator-random_0087",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "亮星y",
+              "var_亮星y"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-addtolist_0089": {
+          "opcode": "data_addtolist",
+          "next": "data-addtolist_0090",
+          "parent": "data-setvariableto_0088",
+          "inputs": {
+            "ITEM": [
+              3,
+              [
+                12,
+                "亮星x",
+                "var_亮星x"
+              ],
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "LIST": [
+              "星x列表",
+              "list_星x列表"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-addtolist_0090": {
+          "opcode": "data_addtolist",
+          "next": "motion-gotoxy_0091",
+          "parent": "data-addtolist_0089",
+          "inputs": {
+            "ITEM": [
+              3,
+              [
+                12,
+                "亮星y",
+                "var_亮星y"
+              ],
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "LIST": [
+              "星y列表",
+              "list_星y列表"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "motion-gotoxy_0091": {
+          "opcode": "motion_gotoxy",
+          "next": "looks-setsizeto_0093",
+          "parent": "data-addtolist_0090",
+          "inputs": {
+            "X": [
+              3,
+              [
+                12,
+                "亮星x",
+                "var_亮星x"
+              ],
+              [
+                4,
+                ""
+              ]
+            ],
+            "Y": [
+              3,
+              [
+                12,
+                "亮星y",
+                "var_亮星y"
+              ],
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "operator-random_0092": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "looks-setsizeto_0093",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "76"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "124"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "looks-setsizeto_0093": {
+          "opcode": "looks_setsizeto",
+          "next": "looks-seteffectto_0095",
+          "parent": "motion-gotoxy_0091",
+          "inputs": {
+            "SIZE": [
+              3,
+              "operator-random_0092",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "operator-random_0094": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "looks-seteffectto_0095",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "0"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "18"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "looks-seteffectto_0095": {
+          "opcode": "looks_seteffectto",
+          "next": "control-create-clone-of_0096",
+          "parent": "looks-setsizeto_0093",
+          "inputs": {
+            "VALUE": [
+              3,
+              "operator-random_0094",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "EFFECT": [
+              "GHOST",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "control-create-clone-of_0096": {
+          "opcode": "control_create_clone_of",
+          "next": "control-wait_0098",
+          "parent": "looks-seteffectto_0095",
+          "inputs": {
+            "CLONE_OPTION": [
+              1,
+              "clone-menu_0097"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "clone-menu_0097": {
+          "opcode": "control_create_clone_of_menu",
+          "next": null,
+          "parent": "control-create-clone-of_0096",
+          "inputs": {},
+          "fields": {
+            "CLONE_OPTION": [
+              "_myself_",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "control-wait_0098": {
+          "opcode": "control_wait",
+          "next": "looks-switchcostumeto_0099",
+          "parent": "control-create-clone-of_0096",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                4,
+                "0.18"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "looks-switchcostumeto_0099": {
+          "opcode": "looks_switchcostumeto",
+          "next": "data-setvariableto_0102",
+          "parent": "control-wait_0098",
+          "inputs": {
+            "COSTUME": [
+              1,
+              "costume-menu_0100"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "costume-menu_0100": {
+          "opcode": "looks_costume",
+          "next": null,
+          "parent": "looks-switchcostumeto_0099",
+          "inputs": {},
+          "fields": {
+            "COSTUME": [
+              "亮星",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "operator-random_0101": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "data-setvariableto_0102",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "148"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "184"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-setvariableto_0102": {
+          "opcode": "data_setvariableto",
+          "next": "data-setvariableto_0104",
+          "parent": "looks-switchcostumeto_0099",
+          "inputs": {
+            "VALUE": [
+              3,
+              "operator-random_0101",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "亮星x",
+              "var_亮星x"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "operator-random_0103": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "data-setvariableto_0104",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "97"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "125"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-setvariableto_0104": {
+          "opcode": "data_setvariableto",
+          "next": "data-addtolist_0105",
+          "parent": "data-setvariableto_0102",
+          "inputs": {
+            "VALUE": [
+              3,
+              "operator-random_0103",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "亮星y",
+              "var_亮星y"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-addtolist_0105": {
+          "opcode": "data_addtolist",
+          "next": "data-addtolist_0106",
+          "parent": "data-setvariableto_0104",
+          "inputs": {
+            "ITEM": [
+              3,
+              [
+                12,
+                "亮星x",
+                "var_亮星x"
+              ],
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "LIST": [
+              "星x列表",
+              "list_星x列表"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-addtolist_0106": {
+          "opcode": "data_addtolist",
+          "next": "motion-gotoxy_0107",
+          "parent": "data-addtolist_0105",
+          "inputs": {
+            "ITEM": [
+              3,
+              [
+                12,
+                "亮星y",
+                "var_亮星y"
+              ],
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "LIST": [
+              "星y列表",
+              "list_星y列表"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "motion-gotoxy_0107": {
+          "opcode": "motion_gotoxy",
+          "next": "looks-setsizeto_0109",
+          "parent": "data-addtolist_0106",
+          "inputs": {
+            "X": [
+              3,
+              [
+                12,
+                "亮星x",
+                "var_亮星x"
+              ],
+              [
+                4,
+                ""
+              ]
+            ],
+            "Y": [
+              3,
+              [
+                12,
+                "亮星y",
+                "var_亮星y"
+              ],
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "operator-random_0108": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "looks-setsizeto_0109",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "76"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "124"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "looks-setsizeto_0109": {
+          "opcode": "looks_setsizeto",
+          "next": "looks-seteffectto_0111",
+          "parent": "motion-gotoxy_0107",
+          "inputs": {
+            "SIZE": [
+              3,
+              "operator-random_0108",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "operator-random_0110": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "looks-seteffectto_0111",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "0"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "18"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "looks-seteffectto_0111": {
+          "opcode": "looks_seteffectto",
+          "next": "control-create-clone-of_0112",
+          "parent": "looks-setsizeto_0109",
+          "inputs": {
+            "VALUE": [
+              3,
+              "operator-random_0110",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "EFFECT": [
+              "GHOST",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "control-create-clone-of_0112": {
+          "opcode": "control_create_clone_of",
+          "next": "control-wait_0114",
+          "parent": "looks-seteffectto_0111",
+          "inputs": {
+            "CLONE_OPTION": [
+              1,
+              "clone-menu_0113"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "clone-menu_0113": {
+          "opcode": "control_create_clone_of_menu",
+          "next": null,
+          "parent": "control-create-clone-of_0112",
+          "inputs": {},
+          "fields": {
+            "CLONE_OPTION": [
+              "_myself_",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "control-wait_0114": {
+          "opcode": "control_wait",
+          "next": "looks-switchcostumeto_0115",
+          "parent": "control-create-clone-of_0112",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                4,
+                "0.18"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "looks-switchcostumeto_0115": {
+          "opcode": "looks_switchcostumeto",
+          "next": "data-setvariableto_0118",
+          "parent": "control-wait_0114",
+          "inputs": {
+            "COSTUME": [
+              1,
+              "costume-menu_0116"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "costume-menu_0116": {
+          "opcode": "looks_costume",
+          "next": null,
+          "parent": "looks-switchcostumeto_0115",
+          "inputs": {},
+          "fields": {
+            "COSTUME": [
+              "亮星",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "operator-random_0117": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "data-setvariableto_0118",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "166"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "202"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-setvariableto_0118": {
+          "opcode": "data_setvariableto",
+          "next": "data-setvariableto_0120",
+          "parent": "looks-switchcostumeto_0115",
+          "inputs": {
+            "VALUE": [
+              3,
+              "operator-random_0117",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "亮星x",
+              "var_亮星x"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "operator-random_0119": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "data-setvariableto_0120",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "22"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "50"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-setvariableto_0120": {
+          "opcode": "data_setvariableto",
+          "next": "data-addtolist_0121",
+          "parent": "data-setvariableto_0118",
+          "inputs": {
+            "VALUE": [
+              3,
+              "operator-random_0119",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "亮星y",
+              "var_亮星y"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-addtolist_0121": {
+          "opcode": "data_addtolist",
+          "next": "data-addtolist_0122",
+          "parent": "data-setvariableto_0120",
+          "inputs": {
+            "ITEM": [
+              3,
+              [
+                12,
+                "亮星x",
+                "var_亮星x"
+              ],
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "LIST": [
+              "星x列表",
+              "list_星x列表"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-addtolist_0122": {
+          "opcode": "data_addtolist",
+          "next": "motion-gotoxy_0123",
+          "parent": "data-addtolist_0121",
+          "inputs": {
+            "ITEM": [
+              3,
+              [
+                12,
+                "亮星y",
+                "var_亮星y"
+              ],
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "LIST": [
+              "星y列表",
+              "list_星y列表"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "motion-gotoxy_0123": {
+          "opcode": "motion_gotoxy",
+          "next": "looks-setsizeto_0125",
+          "parent": "data-addtolist_0122",
+          "inputs": {
+            "X": [
+              3,
+              [
+                12,
+                "亮星x",
+                "var_亮星x"
+              ],
+              [
+                4,
+                ""
+              ]
+            ],
+            "Y": [
+              3,
+              [
+                12,
+                "亮星y",
+                "var_亮星y"
+              ],
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "operator-random_0124": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "looks-setsizeto_0125",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "76"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "124"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "looks-setsizeto_0125": {
+          "opcode": "looks_setsizeto",
+          "next": "looks-seteffectto_0127",
+          "parent": "motion-gotoxy_0123",
+          "inputs": {
+            "SIZE": [
+              3,
+              "operator-random_0124",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "operator-random_0126": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "looks-seteffectto_0127",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "0"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "18"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "looks-seteffectto_0127": {
+          "opcode": "looks_seteffectto",
+          "next": "control-create-clone-of_0128",
+          "parent": "looks-setsizeto_0125",
+          "inputs": {
+            "VALUE": [
+              3,
+              "operator-random_0126",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "EFFECT": [
+              "GHOST",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "control-create-clone-of_0128": {
+          "opcode": "control_create_clone_of",
+          "next": "control-wait_0130",
+          "parent": "looks-seteffectto_0127",
+          "inputs": {
+            "CLONE_OPTION": [
+              1,
+              "clone-menu_0129"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "clone-menu_0129": {
+          "opcode": "control_create_clone_of_menu",
+          "next": null,
+          "parent": "control-create-clone-of_0128",
+          "inputs": {},
+          "fields": {
+            "CLONE_OPTION": [
+              "_myself_",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "control-wait_0130": {
+          "opcode": "control_wait",
+          "next": "control-wait_0131",
+          "parent": "control-create-clone-of_0128",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                4,
+                "0.18"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "control-wait_0131": {
+          "opcode": "control_wait",
+          "next": "pen-setPenSizeTo_0132",
+          "parent": "control-wait_0130",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                4,
+                "0.4"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "pen-setPenSizeTo_0132": {
+          "opcode": "pen_setPenSizeTo",
+          "next": "pen-setPenColorToColor_0133",
+          "parent": "control-wait_0131",
+          "inputs": {
+            "SIZE": [
+              1,
+              [
+                4,
+                "2"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "pen-setPenColorToColor_0133": {
+          "opcode": "pen_setPenColorToColor",
+          "next": "data-setvariableto_0134",
+          "parent": "pen-setPenSizeTo_0132",
+          "inputs": {
+            "COLOR": [
+              1,
+              [
+                9,
+                "#90e0ef"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-setvariableto_0134": {
+          "opcode": "data_setvariableto",
+          "next": "motion-gotoxy_0137",
+          "parent": "pen-setPenColorToColor_0133",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                4,
+                "1"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "星序号",
+              "var_星序号"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-itemoflist_0135": {
+          "opcode": "data_itemoflist",
+          "next": null,
+          "parent": "motion-gotoxy_0137",
+          "inputs": {
+            "INDEX": [
+              3,
+              [
+                12,
+                "星序号",
+                "var_星序号"
+              ],
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "LIST": [
+              "星x列表",
+              "list_星x列表"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-itemoflist_0136": {
+          "opcode": "data_itemoflist",
+          "next": null,
+          "parent": "motion-gotoxy_0137",
+          "inputs": {
+            "INDEX": [
+              3,
+              [
+                12,
+                "星序号",
+                "var_星序号"
+              ],
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "LIST": [
+              "星y列表",
+              "list_星y列表"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "motion-gotoxy_0137": {
+          "opcode": "motion_gotoxy",
+          "next": "pen-penDown_0138",
+          "parent": "data-setvariableto_0134",
+          "inputs": {
+            "X": [
+              3,
+              "data-itemoflist_0135",
+              [
+                4,
+                ""
+              ]
+            ],
+            "Y": [
+              3,
+              "data-itemoflist_0136",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "pen-penDown_0138": {
+          "opcode": "pen_penDown",
+          "next": "control-repeat_0139",
+          "parent": "motion-gotoxy_0137",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "control-repeat_0139": {
+          "opcode": "control_repeat",
+          "next": "pen-penUp_0145",
+          "parent": "pen-penDown_0138",
+          "inputs": {
+            "TIMES": [
+              1,
+              [
+                4,
+                "6"
+              ]
+            ],
+            "SUBSTACK": [
+              2,
+              "data-changevariableby_0140"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-changevariableby_0140": {
+          "opcode": "data_changevariableby",
+          "next": "control-wait_0141",
+          "parent": "control-repeat_0139",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                4,
+                "1"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "星序号",
+              "var_星序号"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "control-wait_0141": {
+          "opcode": "control_wait",
+          "next": "motion-gotoxy_0144",
+          "parent": "data-changevariableby_0140",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                4,
+                "0.16"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-itemoflist_0142": {
+          "opcode": "data_itemoflist",
+          "next": null,
+          "parent": "motion-gotoxy_0144",
+          "inputs": {
+            "INDEX": [
+              3,
+              [
+                12,
+                "星序号",
+                "var_星序号"
+              ],
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "LIST": [
+              "星x列表",
+              "list_星x列表"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "data-itemoflist_0143": {
+          "opcode": "data_itemoflist",
+          "next": null,
+          "parent": "motion-gotoxy_0144",
+          "inputs": {
+            "INDEX": [
+              3,
+              [
+                12,
+                "星序号",
+                "var_星序号"
+              ],
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "LIST": [
+              "星y列表",
+              "list_星y列表"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "motion-gotoxy_0144": {
+          "opcode": "motion_gotoxy",
+          "next": null,
+          "parent": "control-wait_0141",
+          "inputs": {
+            "X": [
+              3,
+              "data-itemoflist_0142",
+              [
+                4,
+                ""
+              ]
+            ],
+            "Y": [
+              3,
+              "data-itemoflist_0143",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "pen-penUp_0145": {
+          "opcode": "pen_penUp",
+          "next": null,
+          "parent": "control-repeat_0139",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "control-start-as-clone_0146": {
+          "opcode": "control_start_as_clone",
+          "next": "looks-show_0147",
+          "parent": null,
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 60,
+          "y": 260
+        },
+        "looks-show_0147": {
+          "opcode": "looks_show",
+          "next": "control-forever_0148",
+          "parent": "control-start-as-clone_0146",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "control-forever_0148": {
+          "opcode": "control_forever",
+          "next": null,
+          "parent": "looks-show_0147",
+          "inputs": {
+            "SUBSTACK": [
+              2,
+              "looks-changeeffectby_0149"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "looks-changeeffectby_0149": {
+          "opcode": "looks_changeeffectby",
+          "next": "control-wait_0150",
+          "parent": "control-forever_0148",
+          "inputs": {
+            "CHANGE": [
+              1,
+              [
+                4,
+                "-8"
+              ]
+            ]
+          },
+          "fields": {
+            "EFFECT": [
+              "GHOST",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "control-wait_0150": {
+          "opcode": "control_wait",
+          "next": "looks-changeeffectby_0151",
+          "parent": "looks-changeeffectby_0149",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                4,
+                "0.2"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "looks-changeeffectby_0151": {
+          "opcode": "looks_changeeffectby",
+          "next": "control-wait_0152",
+          "parent": "control-wait_0150",
+          "inputs": {
+            "CHANGE": [
+              1,
+              [
+                4,
+                "8"
+              ]
+            ]
+          },
+          "fields": {
+            "EFFECT": [
+              "GHOST",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "control-wait_0152": {
+          "opcode": "control_wait",
+          "next": null,
+          "parent": "looks-changeeffectby_0151",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                4,
+                "0.2"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        }
+      },
+      "comments": {},
+      "currentCostume": 0,
+      "costumes": [
+        {
+          "assetId": "50961f289448c468a42db0bc0a144e07",
+          "name": "小星",
+          "bitmapResolution": 1,
+          "md5ext": "50961f289448c468a42db0bc0a144e07.svg",
+          "dataFormat": "svg",
+          "rotationCenterX": 18,
+          "rotationCenterY": 18
+        },
+        {
+          "assetId": "0daa3fc6771fb10e1e6e103931877842",
+          "name": "亮星",
+          "bitmapResolution": 1,
+          "md5ext": "0daa3fc6771fb10e1e6e103931877842.svg",
+          "dataFormat": "svg",
+          "rotationCenterX": 18,
+          "rotationCenterY": 18
+        }
+      ],
+      "sounds": [],
+      "volume": 100,
+      "layerOrder": 1,
+      "visible": false,
+      "x": 0,
+      "y": 0,
+      "size": 100,
+      "direction": 90,
+      "draggable": false,
+      "rotationStyle": "all around"
+    }
+  ],
+  "monitors": [],
+  "extensions": [
+    "pen"
+  ],
+  "meta": {
+    "semver": "3.0.0",
+    "vm": "0.2.0",
+    "agent": "scraino-sb3-generator refined mixed-techniques"
+  }
+}

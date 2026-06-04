@@ -1,0 +1,743 @@
+{
+  "targets": [
+    {
+      "isStage": true,
+      "name": "Stage",
+      "variables": {},
+      "lists": {},
+      "broadcasts": {},
+      "blocks": {},
+      "comments": {},
+      "currentCostume": 0,
+      "costumes": [
+        {
+          "assetId": "1b90faae6449bdd3ae42008356480538",
+          "name": "背景1",
+          "bitmapResolution": 1,
+          "md5ext": "1b90faae6449bdd3ae42008356480538.svg",
+          "dataFormat": "svg",
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ],
+      "sounds": [],
+      "volume": 100,
+      "layerOrder": 0,
+      "tempo": 60,
+      "videoTransparency": 50,
+      "videoState": "on",
+      "textToSpeechLanguage": null
+    },
+    {
+      "isStage": false,
+      "name": "花朵",
+      "variables": {},
+      "lists": {},
+      "broadcasts": {},
+      "blocks": {
+        "event-whenflagclicked_0001": {
+          "opcode": "event_whenflagclicked",
+          "next": "looks-hide_0002",
+          "parent": null,
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 60,
+          "y": 60
+        },
+        "looks-hide_0002": {
+          "opcode": "looks_hide",
+          "next": "control-repeat_0003",
+          "parent": "event-whenflagclicked_0001",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "control-repeat_0003": {
+          "opcode": "control_repeat",
+          "next": null,
+          "parent": "looks-hide_0002",
+          "inputs": {
+            "TIMES": [
+              1,
+              [
+                4,
+                "20"
+              ]
+            ],
+            "SUBSTACK": [
+              2,
+              "looks-switchcostumeto_0004"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "looks-switchcostumeto_0004": {
+          "opcode": "looks_switchcostumeto",
+          "next": "motion-gotoxy_0008",
+          "parent": "control-repeat_0003",
+          "inputs": {
+            "COSTUME": [
+              1,
+              "costume-menu_0005"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "costume-menu_0005": {
+          "opcode": "looks_costume",
+          "next": null,
+          "parent": "looks-switchcostumeto_0004",
+          "inputs": {},
+          "fields": {
+            "COSTUME": [
+              "小花",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "operator-random_0006": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "motion-gotoxy_0008",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "-220"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "220"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "operator-random_0007": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "motion-gotoxy_0008",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "-145"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "-60"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "motion-gotoxy_0008": {
+          "opcode": "motion_gotoxy",
+          "next": "looks-setsizeto_0010",
+          "parent": "looks-switchcostumeto_0004",
+          "inputs": {
+            "X": [
+              3,
+              "operator-random_0006",
+              [
+                4,
+                ""
+              ]
+            ],
+            "Y": [
+              3,
+              "operator-random_0007",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "operator-random_0009": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "looks-setsizeto_0010",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "38"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "78"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "looks-setsizeto_0010": {
+          "opcode": "looks_setsizeto",
+          "next": "looks-seteffectto_0012",
+          "parent": "motion-gotoxy_0008",
+          "inputs": {
+            "SIZE": [
+              3,
+              "operator-random_0009",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "operator-random_0011": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "looks-seteffectto_0012",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "1"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "80"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "looks-seteffectto_0012": {
+          "opcode": "looks_seteffectto",
+          "next": "control-create-clone-of_0013",
+          "parent": "looks-setsizeto_0010",
+          "inputs": {
+            "VALUE": [
+              3,
+              "operator-random_0011",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {
+            "EFFECT": [
+              "COLOR",
+              null
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "control-create-clone-of_0013": {
+          "opcode": "control_create_clone_of",
+          "next": null,
+          "parent": "looks-seteffectto_0012",
+          "inputs": {
+            "CLONE_OPTION": [
+              1,
+              "clone-menu_0014"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "clone-menu_0014": {
+          "opcode": "control_create_clone_of_menu",
+          "next": null,
+          "parent": "control-create-clone-of_0013",
+          "inputs": {},
+          "fields": {
+            "CLONE_OPTION": [
+              "_myself_",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "control-start-as-clone_0015": {
+          "opcode": "control_start_as_clone",
+          "next": "looks-show_0016",
+          "parent": null,
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 60,
+          "y": 240
+        },
+        "looks-show_0016": {
+          "opcode": "looks_show",
+          "next": null,
+          "parent": "control-start-as-clone_0015",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        }
+      },
+      "comments": {},
+      "currentCostume": 0,
+      "costumes": [
+        {
+          "assetId": "c86f993ff93741d3f700abe051228b31",
+          "name": "花瓣1",
+          "bitmapResolution": 1,
+          "md5ext": "c86f993ff93741d3f700abe051228b31.svg",
+          "dataFormat": "svg",
+          "rotationCenterX": 27,
+          "rotationCenterY": 27
+        },
+        {
+          "assetId": "b219f6ad77475a874413a6d09ccd7d39",
+          "name": "花瓣2",
+          "bitmapResolution": 1,
+          "md5ext": "b219f6ad77475a874413a6d09ccd7d39.svg",
+          "dataFormat": "svg",
+          "rotationCenterX": 27,
+          "rotationCenterY": 27
+        },
+        {
+          "assetId": "e336a661f810eb9a56356959a6c5392e",
+          "name": "小花",
+          "bitmapResolution": 1,
+          "md5ext": "e336a661f810eb9a56356959a6c5392e.svg",
+          "dataFormat": "svg",
+          "rotationCenterX": 32,
+          "rotationCenterY": 32
+        }
+      ],
+      "sounds": [],
+      "volume": 100,
+      "layerOrder": 1,
+      "visible": false,
+      "x": 0,
+      "y": 0,
+      "size": 100,
+      "direction": 90,
+      "draggable": false,
+      "rotationStyle": "all around"
+    },
+    {
+      "isStage": false,
+      "name": "蜜蜂",
+      "variables": {},
+      "lists": {},
+      "broadcasts": {},
+      "blocks": {
+        "event-whenflagclicked_0001": {
+          "opcode": "event_whenflagclicked",
+          "next": "looks-hide_0002",
+          "parent": null,
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 60,
+          "y": 60
+        },
+        "looks-hide_0002": {
+          "opcode": "looks_hide",
+          "next": "control-repeat_0003",
+          "parent": "event-whenflagclicked_0001",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "control-repeat_0003": {
+          "opcode": "control_repeat",
+          "next": null,
+          "parent": "looks-hide_0002",
+          "inputs": {
+            "TIMES": [
+              1,
+              [
+                4,
+                "6"
+              ]
+            ],
+            "SUBSTACK": [
+              2,
+              "motion-gotoxy_0006"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "operator-random_0004": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "motion-gotoxy_0006",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "-220"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "220"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "operator-random_0005": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "motion-gotoxy_0006",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "-50"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "130"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "motion-gotoxy_0006": {
+          "opcode": "motion_gotoxy",
+          "next": "looks-setsizeto_0007",
+          "parent": "control-repeat_0003",
+          "inputs": {
+            "X": [
+              3,
+              "operator-random_0004",
+              [
+                4,
+                ""
+              ]
+            ],
+            "Y": [
+              3,
+              "operator-random_0005",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "looks-setsizeto_0007": {
+          "opcode": "looks_setsizeto",
+          "next": "control-create-clone-of_0008",
+          "parent": "motion-gotoxy_0006",
+          "inputs": {
+            "SIZE": [
+              1,
+              [
+                4,
+                "55"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "control-create-clone-of_0008": {
+          "opcode": "control_create_clone_of",
+          "next": null,
+          "parent": "looks-setsizeto_0007",
+          "inputs": {
+            "CLONE_OPTION": [
+              1,
+              "clone-menu_0009"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "clone-menu_0009": {
+          "opcode": "control_create_clone_of_menu",
+          "next": null,
+          "parent": "control-create-clone-of_0008",
+          "inputs": {},
+          "fields": {
+            "CLONE_OPTION": [
+              "_myself_",
+              null
+            ]
+          },
+          "shadow": true,
+          "topLevel": false
+        },
+        "control-start-as-clone_0010": {
+          "opcode": "control_start_as_clone",
+          "next": "control-forever_0011",
+          "parent": null,
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 60,
+          "y": 240
+        },
+        "control-forever_0011": {
+          "opcode": "control_forever",
+          "next": null,
+          "parent": "control-start-as-clone_0010",
+          "inputs": {
+            "SUBSTACK": [
+              2,
+              "looks-show_0012"
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "looks-show_0012": {
+          "opcode": "looks_show",
+          "next": "motion-glidesecstoxy_0016",
+          "parent": "control-forever_0011",
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "operator-random_0013": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "motion-glidesecstoxy_0016",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "1"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "3"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "operator-random_0014": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "motion-glidesecstoxy_0016",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "-220"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "220"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "operator-random_0015": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "motion-glidesecstoxy_0016",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "-120"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "130"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "motion-glidesecstoxy_0016": {
+          "opcode": "motion_glidesecstoxy",
+          "next": "motion-turnright_0018",
+          "parent": "looks-show_0012",
+          "inputs": {
+            "SECS": [
+              3,
+              "operator-random_0013",
+              [
+                4,
+                ""
+              ]
+            ],
+            "X": [
+              3,
+              "operator-random_0014",
+              [
+                4,
+                ""
+              ]
+            ],
+            "Y": [
+              3,
+              "operator-random_0015",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "operator-random_0017": {
+          "opcode": "operator_random",
+          "next": null,
+          "parent": "motion-turnright_0018",
+          "inputs": {
+            "FROM": [
+              1,
+              [
+                4,
+                "-30"
+              ]
+            ],
+            "TO": [
+              1,
+              [
+                4,
+                "30"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "motion-turnright_0018": {
+          "opcode": "motion_turnright",
+          "next": null,
+          "parent": "motion-glidesecstoxy_0016",
+          "inputs": {
+            "DEGREES": [
+              3,
+              "operator-random_0017",
+              [
+                4,
+                ""
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        }
+      },
+      "comments": {},
+      "currentCostume": 0,
+      "costumes": [
+        {
+          "assetId": "af585135c1a92dc484db1e96c5af61af",
+          "name": "蜜蜂",
+          "bitmapResolution": 1,
+          "md5ext": "af585135c1a92dc484db1e96c5af61af.svg",
+          "dataFormat": "svg",
+          "rotationCenterX": 27,
+          "rotationCenterY": 18
+        }
+      ],
+      "sounds": [],
+      "volume": 100,
+      "layerOrder": 2,
+      "visible": false,
+      "x": 0,
+      "y": 0,
+      "size": 100,
+      "direction": 90,
+      "draggable": false,
+      "rotationStyle": "all around"
+    }
+  ],
+  "monitors": [],
+  "extensions": [],
+  "meta": {
+    "semver": "3.0.0",
+    "vm": "0.2.0",
+    "agent": "scraino-sb3-generator refined mixed-techniques"
+  }
+}

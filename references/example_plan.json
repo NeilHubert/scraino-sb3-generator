@@ -1,0 +1,37 @@
+{
+  "title": "计数移动示例",
+  "stage": {
+    "color": "#ffffff"
+  },
+  "sprites": [
+    {
+      "name": "小球",
+      "color": "#ffab19",
+      "x": 0,
+      "y": 0,
+      "variables": {
+        "步数": 0
+      },
+      "scripts": [
+        {
+          "event": "green_flag",
+          "blocks": [
+            { "op": "set_variable", "name": "步数", "value": 0 },
+            { "op": "say", "message": "开始移动", "secs": 1 },
+            {
+              "op": "repeat",
+              "times": 5,
+              "blocks": [
+                { "op": "move", "steps": 10 },
+                { "op": "turn_right", "degrees": 15 },
+                { "op": "change_variable", "name": "步数", "value": 1 },
+                { "op": "wait", "secs": 0.2 }
+              ]
+            },
+            { "op": "say", "message": "完成", "secs": 1 }
+          ]
+        }
+      ]
+    }
+  ]
+}

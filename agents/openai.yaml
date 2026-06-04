@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scraino SB3 Generator"
+  short_description: "Create simple Scraino-compatible .sb3 files"
+  default_prompt: "Use $scraino-sb3-generator to turn my natural-language Scraino/Scratch project request into a real .sb3 file."

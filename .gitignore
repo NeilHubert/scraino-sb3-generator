@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+
+# Extracted from a local Scraino installation; not part of the published skill.
+assets/scraino_gui/
+
+# Common generated output folders.
+output/
+tmp/

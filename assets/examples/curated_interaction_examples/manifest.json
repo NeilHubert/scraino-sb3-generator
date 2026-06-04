@@ -1,0 +1,15 @@
+{
+  "purpose": "A tiny curated interaction set. Keep the skill sharp: examples are standards to learn from, not a bulk library.",
+  "projects": [
+    {
+      "file": "02_password_door.sb3",
+      "title": "口令之门",
+      "why": "A concrete requested interaction becomes a finished object: ask the user, branch with if/else, switch costume state, and provide visual feedback."
+    },
+    {
+      "file": "08_color_sensor_maze.sb3",
+      "title": "颜色探测迷宫",
+      "why": "Sensing blocks serve real scene logic: keyboard/drag input, touching-color zones, and feedback tied to the visible environment."
+    }
+  ]
+}

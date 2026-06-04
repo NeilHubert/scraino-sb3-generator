@@ -1,0 +1,1062 @@
+{
+  "generatedBy": "extract from local Scraino app bundle and bundled example .sb3 files",
+  "scrainoInstall": "C:/Program Files (x86)/Scraino",
+  "scrainoVersionSeenInExtractedPackage": "0.2.21",
+  "bundlePath": "C:/Users/Admin/Desktop/codeXscra/scraino_app_extract/renderer/scratch3/lib.min.js",
+  "examplesDir": "C:/Program Files (x86)/Scraino/akari/examples",
+  "bundleOpcodeCount": 288,
+  "toolboxBlockTypeCount": 132,
+  "bundleOpcodesByPrefix": {
+    "arduino": [
+      "arduino_analogRead",
+      "arduino_analogWrite",
+      "arduino_delay",
+      "arduino_digitalRead",
+      "arduino_digitalWrite",
+      "arduino_digitronBrightness",
+      "arduino_digitronDisplay",
+      "arduino_digitronInit",
+      "arduino_digitronPositionDisplay",
+      "arduino_digitronSetmode",
+      "arduino_digitronWrite",
+      "arduino_eepromLength",
+      "arduino_eepromRead",
+      "arduino_eepromWrite",
+      "arduino_iotOnReceive",
+      "arduino_irRemoteInit",
+      "arduino_irRemoteKey",
+      "arduino_lcdInit",
+      "arduino_lcdPrint",
+      "arduino_lcdSet",
+      "arduino_lcdSetCursor",
+      "arduino_lcdWrite",
+      "arduino_main",
+      "arduino_pinMode",
+      "arduino_pulseIn",
+      "arduino_readDHT",
+      "arduino_readDS18B20",
+      "arduino_readLM35",
+      "arduino_readMPU6050",
+      "arduino_rgb",
+      "arduino_serialAvailable",
+      "arduino_serialInit",
+      "arduino_serialOutput",
+      "arduino_serialRead",
+      "arduino_servoWrite",
+      "arduino_shiftIn",
+      "arduino_shiftOut",
+      "arduino_tone",
+      "arduino_ultrasonicSensor",
+      "arduino_wireReadbyte",
+      "arduino_wireWrite"
+    ],
+    "argument": [
+      "argument_editor_boolean",
+      "argument_editor_string_number",
+      "argument_reporter_boolean",
+      "argument_reporter_string_number"
+    ],
+    "control": [
+      "control_all_at_once",
+      "control_clear_counter",
+      "control_create_clone_of",
+      "control_create_clone_of_menu",
+      "control_delete_this_clone",
+      "control_for_each",
+      "control_forever",
+      "control_get_counter",
+      "control_if",
+      "control_if_else",
+      "control_incr_counter",
+      "control_repeat",
+      "control_repeat_until",
+      "control_start_as_clone",
+      "control_stop",
+      "control_wait",
+      "control_wait_off",
+      "control_wait_until",
+      "control_while"
+    ],
+    "data": [
+      "data_addtolist",
+      "data_changevariableby",
+      "data_deleteoflist",
+      "data_hidelist",
+      "data_hidevariable",
+      "data_insertatlist",
+      "data_itemnumoflist",
+      "data_itemoflist",
+      "data_length",
+      "data_lengthoflist",
+      "data_listcontainsitem",
+      "data_listcontents",
+      "data_listindexall",
+      "data_listindexrandom",
+      "data_lists",
+      "data_replaceitemoflist",
+      "data_setvariableto",
+      "data_showlist",
+      "data_showvariable",
+      "data_type",
+      "data_variable"
+    ],
+    "dataArduino": [
+      "dataArduino_declarevariable",
+      "dataArduino_primitive",
+      "dataArduino_setvariableto",
+      "dataArduino_variable"
+    ],
+    "event": [
+      "event_broadcast",
+      "event_broadcast_menu",
+      "event_broadcastandwait",
+      "event_touchingobjectmenu",
+      "event_whenbackdropswitchesto",
+      "event_whenbroadcastreceived",
+      "event_whenflagclicked",
+      "event_whengreaterthan",
+      "event_whenkeypressed",
+      "event_whenstageclicked",
+      "event_whenthisspriteclicked",
+      "event_whentouchingobject"
+    ],
+    "looks": [
+      "looks_backdropname",
+      "looks_backdropnumbername",
+      "looks_backdrops",
+      "looks_changeeffectby",
+      "looks_changesizeby",
+      "looks_changestretchby",
+      "looks_cleargraphiceffects",
+      "looks_costume",
+      "looks_costumenumbername",
+      "looks_goforwardbackwardlayers",
+      "looks_gotofrontback",
+      "looks_hide",
+      "looks_hideallsprites",
+      "looks_nextbackdrop",
+      "looks_nextcostume",
+      "looks_say",
+      "looks_sayforsecs",
+      "looks_seteffectto",
+      "looks_setsizeto",
+      "looks_setstretchto",
+      "looks_show",
+      "looks_size",
+      "looks_switchbackdropto",
+      "looks_switchbackdroptoandwait",
+      "looks_switchcostumeto",
+      "looks_think",
+      "looks_thinkforsecs"
+    ],
+    "motion": [
+      "motion_align_scene",
+      "motion_changexby",
+      "motion_changeyby",
+      "motion_direction",
+      "motion_glidesecstoxy",
+      "motion_glideto",
+      "motion_glideto_menu",
+      "motion_goto",
+      "motion_goto_menu",
+      "motion_gotoxy",
+      "motion_ifonedgebounce",
+      "motion_movesteps",
+      "motion_pointindirection",
+      "motion_pointtowards",
+      "motion_pointtowards_menu",
+      "motion_scroll_right",
+      "motion_scroll_up",
+      "motion_setrotationstyle",
+      "motion_setx",
+      "motion_sety",
+      "motion_turnleft",
+      "motion_turnright",
+      "motion_xposition",
+      "motion_xscroll",
+      "motion_yposition",
+      "motion_yscroll"
+    ],
+    "music": [
+      "music_changeTempo",
+      "music_getTempo",
+      "music_menu_DRUM",
+      "music_menu_INSTRUMENT",
+      "music_playDrumForBeats",
+      "music_playNoteForBeats",
+      "music_restForBeats",
+      "music_setInstrument",
+      "music_setTempo"
+    ],
+    "nano": [
+      "nano_analogRead",
+      "nano_analogWrite",
+      "nano_digitalRead",
+      "nano_digitalWrite",
+      "nano_flameSensor",
+      "nano_gyroSensor",
+      "nano_humiditySensor",
+      "nano_infraredAvoidanceSwitch",
+      "nano_irRemoteInit",
+      "nano_irRemoteKey",
+      "nano_keySwitch",
+      "nano_lightSensor",
+      "nano_linepatrolSwitch",
+      "nano_magneticSwitch",
+      "nano_main",
+      "nano_microSwitch",
+      "nano_oledAllFill",
+      "nano_oledChar",
+      "nano_oledCircle",
+      "nano_oledDrawLine",
+      "nano_oledInit",
+      "nano_oledRect",
+      "nano_oledSetMode",
+      "nano_oledSetRotation",
+      "nano_oledText",
+      "nano_oledTriangle",
+      "nano_playTone",
+      "nano_playVoice",
+      "nano_pmSensor",
+      "nano_pressureSensor",
+      "nano_rgb",
+      "nano_selflockSwitch",
+      "nano_setElectromagnet",
+      "nano_setLED",
+      "nano_setMotor",
+      "nano_setServo",
+      "nano_shakeSensor",
+      "nano_sliderSensor",
+      "nano_soundSensor",
+      "nano_temperatureSensor",
+      "nano_tvocSensor",
+      "nano_ultrasonicSensor"
+    ],
+    "operator": [
+      "operator_add",
+      "operator_and",
+      "operator_and_off",
+      "operator_bitwise_not_off",
+      "operator_contains",
+      "operator_divide",
+      "operator_equals",
+      "operator_gt",
+      "operator_join",
+      "operator_length",
+      "operator_letter_of",
+      "operator_lt",
+      "operator_map_off",
+      "operator_mathop",
+      "operator_mod",
+      "operator_multiply",
+      "operator_not",
+      "operator_not_off",
+      "operator_or",
+      "operator_or_off",
+      "operator_random",
+      "operator_round",
+      "operator_subtract"
+    ],
+    "pen": [
+      "pen_changePenHueBy",
+      "pen_changePenShadeBy",
+      "pen_changePenSizeBy",
+      "pen_clear",
+      "pen_penDown",
+      "pen_penUp",
+      "pen_setPenColorToColor",
+      "pen_setPenHueToNumber",
+      "pen_setPenShadeToNumber",
+      "pen_setPenSizeTo",
+      "pen_stamp"
+    ],
+    "procedures": [
+      "procedures_call",
+      "procedures_definition",
+      "procedures_defreturn",
+      "procedures_prototype"
+    ],
+    "sensing": [
+      "sensing_answer",
+      "sensing_askandwait",
+      "sensing_coloristouchingcolor",
+      "sensing_current",
+      "sensing_currentmenu",
+      "sensing_dayssince2000",
+      "sensing_distanceto",
+      "sensing_distancetomenu",
+      "sensing_keyoptions",
+      "sensing_keypressed",
+      "sensing_loud",
+      "sensing_loudness",
+      "sensing_mousedown",
+      "sensing_mousex",
+      "sensing_mousey",
+      "sensing_of",
+      "sensing_of_object_menu",
+      "sensing_resettimer",
+      "sensing_setdragmode",
+      "sensing_timer",
+      "sensing_touchingcolor",
+      "sensing_touchingobject",
+      "sensing_touchingobjectmenu",
+      "sensing_userid",
+      "sensing_username"
+    ],
+    "sound": [
+      "sound_beats_menu",
+      "sound_changeeffectby",
+      "sound_changevolumeby",
+      "sound_cleareffects",
+      "sound_effects_menu",
+      "sound_play",
+      "sound_playuntildone",
+      "sound_seteffectto",
+      "sound_setvolumeto",
+      "sound_sounds_menu",
+      "sound_stopallsounds",
+      "sound_tempo",
+      "sound_volume"
+    ],
+    "videoSensing": [
+      "videoSensing_menu_ATTRIBUTE",
+      "videoSensing_menu_SUBJECT",
+      "videoSensing_menu_VIDEO_STATE",
+      "videoSensing_setVideoTransparency",
+      "videoSensing_videoOn",
+      "videoSensing_videoToggle",
+      "videoSensing_whenMotionGreaterThan"
+    ]
+  },
+  "toolboxBlockTypes": [
+    "control_create_clone_of",
+    "control_create_clone_of_menu",
+    "control_delete_this_clone",
+    "control_forever",
+    "control_if",
+    "control_if_else",
+    "control_repeat",
+    "control_repeat_until",
+    "control_start_as_clone",
+    "control_stop",
+    "control_wait",
+    "control_wait_off",
+    "control_wait_until",
+    "event_broadcast",
+    "event_broadcast_menu",
+    "event_broadcastandwait",
+    "event_whenbackdropswitchesto",
+    "event_whenbroadcastreceived",
+    "event_whenflagclicked",
+    "event_whengreaterthan",
+    "event_whenkeypressed",
+    "event_whenstageclicked",
+    "event_whenthisspriteclicked",
+    "extension_music_drum",
+    "extension_music_reporter",
+    "extension_pen_down",
+    "extension_wedo_boolean",
+    "extension_wedo_hat",
+    "extension_wedo_motor",
+    "extension_wedo_tilt_menu",
+    "extension_wedo_tilt_reporter",
+    "looks_backdropnumbername",
+    "looks_backdrops",
+    "looks_changeeffectby",
+    "looks_changesizeby",
+    "looks_cleargraphiceffects",
+    "looks_costume",
+    "looks_costumenumbername",
+    "looks_goforwardbackwardlayers",
+    "looks_gotofrontback",
+    "looks_hide",
+    "looks_nextbackdrop",
+    "looks_nextcostume",
+    "looks_say",
+    "looks_sayforsecs",
+    "looks_seteffectto",
+    "looks_setsizeto",
+    "looks_show",
+    "looks_size",
+    "looks_switchbackdropto",
+    "looks_switchbackdroptoandwait",
+    "looks_switchcostumeto",
+    "looks_think",
+    "looks_thinkforsecs",
+    "motion_changexby",
+    "motion_changeyby",
+    "motion_direction",
+    "motion_glidesecstoxy",
+    "motion_glideto",
+    "motion_glideto_menu",
+    "motion_goto",
+    "motion_goto_menu",
+    "motion_gotoxy",
+    "motion_ifonedgebounce",
+    "motion_movesteps",
+    "motion_pointindirection",
+    "motion_pointtowards",
+    "motion_pointtowards_menu",
+    "motion_setrotationstyle",
+    "motion_setx",
+    "motion_sety",
+    "motion_turnleft",
+    "motion_turnright",
+    "motion_xposition",
+    "motion_yposition",
+    "operator_add",
+    "operator_and",
+    "operator_and_off",
+    "operator_bitwise_not_off",
+    "operator_contains",
+    "operator_divide",
+    "operator_equals",
+    "operator_gt",
+    "operator_join",
+    "operator_length",
+    "operator_letter_of",
+    "operator_lt",
+    "operator_map_off",
+    "operator_mathop",
+    "operator_mod",
+    "operator_multiply",
+    "operator_not",
+    "operator_not_off",
+    "operator_or",
+    "operator_or_off",
+    "operator_random",
+    "operator_round",
+    "operator_subtract",
+    "procedures_definition",
+    "procedures_prototype",
+    "sensing_answer",
+    "sensing_askandwait",
+    "sensing_coloristouchingcolor",
+    "sensing_current",
+    "sensing_dayssince2000",
+    "sensing_distanceto",
+    "sensing_distancetomenu",
+    "sensing_keyoptions",
+    "sensing_keypressed",
+    "sensing_loudness",
+    "sensing_mousedown",
+    "sensing_mousex",
+    "sensing_mousey",
+    "sensing_of",
+    "sensing_of_object_menu",
+    "sensing_resettimer",
+    "sensing_setdragmode",
+    "sensing_timer",
+    "sensing_touchingcolor",
+    "sensing_touchingobject",
+    "sensing_touchingobjectmenu",
+    "sensing_username",
+    "sound_changeeffectby",
+    "sound_changevolumeby",
+    "sound_cleareffects",
+    "sound_play",
+    "sound_playuntildone",
+    "sound_seteffectto",
+    "sound_setvolumeto",
+    "sound_sounds_menu",
+    "sound_stopallsounds",
+    "sound_volume"
+  ],
+  "bundledExampleExtensions": {
+    "00.sb3": [],
+    "01.sb3": [],
+    "02.sb3": [],
+    "03.sb3": [
+      "pen"
+    ],
+    "04.sb3": [],
+    "05.sb3": [],
+    "06.sb3": [
+      "music"
+    ],
+    "07.sb3": [],
+    "08.sb3": [
+      "pen"
+    ],
+    "09.sb3": [
+      "nano"
+    ],
+    "10.sb3": [
+      "nano"
+    ],
+    "11.sb3": [
+      "nano"
+    ],
+    "12.sb3": [
+      "nano"
+    ],
+    "13.sb3": [
+      "nano"
+    ]
+  },
+  "bundledExampleOpcodeShapes": {
+    "control_create_clone_of": {
+      "count": 1,
+      "inputs": [
+        "CLONE_OPTION"
+      ],
+      "fields": []
+    },
+    "control_create_clone_of_menu": {
+      "count": 1,
+      "inputs": [],
+      "fields": [
+        "CLONE_OPTION"
+      ]
+    },
+    "control_delete_this_clone": {
+      "count": 2,
+      "inputs": [],
+      "fields": []
+    },
+    "control_forever": {
+      "count": 15,
+      "inputs": [
+        "SUBSTACK"
+      ],
+      "fields": []
+    },
+    "control_if": {
+      "count": 4,
+      "inputs": [
+        "CONDITION",
+        "SUBSTACK"
+      ],
+      "fields": []
+    },
+    "control_if_else": {
+      "count": 3,
+      "inputs": [
+        "CONDITION",
+        "SUBSTACK",
+        "SUBSTACK2"
+      ],
+      "fields": []
+    },
+    "control_repeat": {
+      "count": 8,
+      "inputs": [
+        "SUBSTACK",
+        "TIMES"
+      ],
+      "fields": []
+    },
+    "control_start_as_clone": {
+      "count": 1,
+      "inputs": [],
+      "fields": []
+    },
+    "control_stop": {
+      "count": 3,
+      "inputs": [],
+      "fields": [
+        "STOP_OPTION"
+      ]
+    },
+    "control_wait": {
+      "count": 24,
+      "inputs": [
+        "DURATION"
+      ],
+      "fields": []
+    },
+    "dataArduino_declarevariable": {
+      "count": 1,
+      "inputs": [],
+      "fields": [
+        "ARDUINO",
+        "OPERATOR"
+      ]
+    },
+    "dataArduino_setvariableto": {
+      "count": 2,
+      "inputs": [
+        "VALUE"
+      ],
+      "fields": [
+        "ARDUINO",
+        "OPERATOR"
+      ]
+    },
+    "data_setvariableto": {
+      "count": 6,
+      "inputs": [
+        "VALUE"
+      ],
+      "fields": [
+        "VARIABLE"
+      ]
+    },
+    "event_whenflagclicked": {
+      "count": 22,
+      "inputs": [],
+      "fields": []
+    },
+    "event_whenkeypressed": {
+      "count": 4,
+      "inputs": [],
+      "fields": [
+        "KEY_OPTION"
+      ]
+    },
+    "event_whenthisspriteclicked": {
+      "count": 1,
+      "inputs": [],
+      "fields": []
+    },
+    "looks_changeeffectby": {
+      "count": 1,
+      "inputs": [
+        "CHANGE"
+      ],
+      "fields": [
+        "EFFECT"
+      ]
+    },
+    "looks_costume": {
+      "count": 6,
+      "inputs": [],
+      "fields": [
+        "COSTUME"
+      ]
+    },
+    "looks_gotofrontback": {
+      "count": 4,
+      "inputs": [],
+      "fields": [
+        "FRONT_BACK"
+      ]
+    },
+    "looks_hide": {
+      "count": 5,
+      "inputs": [],
+      "fields": []
+    },
+    "looks_nextbackdrop": {
+      "count": 1,
+      "inputs": [],
+      "fields": []
+    },
+    "looks_sayforsecs": {
+      "count": 13,
+      "inputs": [
+        "MESSAGE",
+        "SECS"
+      ],
+      "fields": []
+    },
+    "looks_seteffectto": {
+      "count": 1,
+      "inputs": [
+        "VALUE"
+      ],
+      "fields": [
+        "EFFECT"
+      ]
+    },
+    "looks_setsizeto": {
+      "count": 1,
+      "inputs": [
+        "SIZE"
+      ],
+      "fields": []
+    },
+    "looks_show": {
+      "count": 5,
+      "inputs": [],
+      "fields": []
+    },
+    "looks_switchcostumeto": {
+      "count": 6,
+      "inputs": [
+        "COSTUME"
+      ],
+      "fields": []
+    },
+    "motion_changexby": {
+      "count": 2,
+      "inputs": [
+        "DX"
+      ],
+      "fields": []
+    },
+    "motion_changeyby": {
+      "count": 3,
+      "inputs": [
+        "DY"
+      ],
+      "fields": []
+    },
+    "motion_glidesecstoxy": {
+      "count": 1,
+      "inputs": [
+        "SECS",
+        "X",
+        "Y"
+      ],
+      "fields": []
+    },
+    "motion_glideto": {
+      "count": 1,
+      "inputs": [
+        "SECS",
+        "TO"
+      ],
+      "fields": []
+    },
+    "motion_glideto_menu": {
+      "count": 1,
+      "inputs": [],
+      "fields": [
+        "TO"
+      ]
+    },
+    "motion_gotoxy": {
+      "count": 9,
+      "inputs": [
+        "X",
+        "Y"
+      ],
+      "fields": []
+    },
+    "motion_movesteps": {
+      "count": 3,
+      "inputs": [
+        "STEPS"
+      ],
+      "fields": []
+    },
+    "motion_pointindirection": {
+      "count": 7,
+      "inputs": [
+        "DIRECTION"
+      ],
+      "fields": []
+    },
+    "motion_turnright": {
+      "count": 6,
+      "inputs": [
+        "DEGREES"
+      ],
+      "fields": []
+    },
+    "music_menu_INSTRUMENT": {
+      "count": 1,
+      "inputs": [],
+      "fields": [
+        "INSTRUMENT"
+      ]
+    },
+    "music_playNoteForBeats": {
+      "count": 32,
+      "inputs": [
+        "BEATS",
+        "NOTE"
+      ],
+      "fields": []
+    },
+    "music_restForBeats": {
+      "count": 4,
+      "inputs": [
+        "BEATS"
+      ],
+      "fields": []
+    },
+    "music_setInstrument": {
+      "count": 1,
+      "inputs": [
+        "INSTRUMENT"
+      ],
+      "fields": []
+    },
+    "nano_lightSensor": {
+      "count": 1,
+      "inputs": [
+        "PORT"
+      ],
+      "fields": []
+    },
+    "nano_main": {
+      "count": 4,
+      "inputs": [
+        "SUBSTACK2",
+        "SUBSTACK"
+      ],
+      "fields": []
+    },
+    "nano_menu_ANALOG_PORT": {
+      "count": 1,
+      "inputs": [],
+      "fields": [
+        "ANALOG_PORT"
+      ]
+    },
+    "nano_menu_DIGITAL_PORT": {
+      "count": 2,
+      "inputs": [],
+      "fields": [
+        "DIGITAL_PORT"
+      ]
+    },
+    "nano_menu_GENERAL_PORT": {
+      "count": 1,
+      "inputs": [],
+      "fields": [
+        "GENERAL_PORT"
+      ]
+    },
+    "nano_menu_MOTOR_PORT": {
+      "count": 8,
+      "inputs": [],
+      "fields": [
+        "MOTOR_PORT"
+      ]
+    },
+    "nano_menu_SWITCH_STAT": {
+      "count": 2,
+      "inputs": [],
+      "fields": [
+        "SWITCH_STAT"
+      ]
+    },
+    "nano_setLED": {
+      "count": 2,
+      "inputs": [
+        "PORT",
+        "STAT"
+      ],
+      "fields": []
+    },
+    "nano_setMotor": {
+      "count": 8,
+      "inputs": [
+        "PORT",
+        "SPEED"
+      ],
+      "fields": []
+    },
+    "nano_ultrasonicSensor": {
+      "count": 1,
+      "inputs": [
+        "PORT"
+      ],
+      "fields": []
+    },
+    "operator_add": {
+      "count": 3,
+      "inputs": [
+        "NUM1",
+        "NUM2"
+      ],
+      "fields": []
+    },
+    "operator_divide": {
+      "count": 3,
+      "inputs": [
+        "NUM1",
+        "NUM2"
+      ],
+      "fields": []
+    },
+    "operator_equals": {
+      "count": 1,
+      "inputs": [
+        "OPERAND1",
+        "OPERAND2"
+      ],
+      "fields": []
+    },
+    "operator_lt": {
+      "count": 1,
+      "inputs": [
+        "OPERAND1",
+        "OPERAND2"
+      ],
+      "fields": []
+    },
+    "operator_multiply": {
+      "count": 3,
+      "inputs": [
+        "NUM1",
+        "NUM2"
+      ],
+      "fields": []
+    },
+    "operator_random": {
+      "count": 6,
+      "inputs": [
+        "FROM",
+        "TO"
+      ],
+      "fields": []
+    },
+    "pen_clear": {
+      "count": 2,
+      "inputs": [],
+      "fields": []
+    },
+    "pen_penDown": {
+      "count": 1,
+      "inputs": [],
+      "fields": []
+    },
+    "pen_setPenColorToColor": {
+      "count": 1,
+      "inputs": [
+        "COLOR"
+      ],
+      "fields": []
+    },
+    "pen_setPenSizeTo": {
+      "count": 1,
+      "inputs": [
+        "SIZE"
+      ],
+      "fields": []
+    },
+    "pen_stamp": {
+      "count": 2,
+      "inputs": [],
+      "fields": []
+    },
+    "sensing_answer": {
+      "count": 1,
+      "inputs": [],
+      "fields": []
+    },
+    "sensing_askandwait": {
+      "count": 1,
+      "inputs": [
+        "QUESTION"
+      ],
+      "fields": []
+    },
+    "sensing_current": {
+      "count": 8,
+      "inputs": [],
+      "fields": [
+        "CURRENTMENU"
+      ]
+    },
+    "sensing_touchingcolor": {
+      "count": 1,
+      "inputs": [
+        "COLOR"
+      ],
+      "fields": []
+    },
+    "sensing_touchingobject": {
+      "count": 4,
+      "inputs": [
+        "TOUCHINGOBJECTMENU"
+      ],
+      "fields": []
+    },
+    "sensing_touchingobjectmenu": {
+      "count": 4,
+      "inputs": [],
+      "fields": [
+        "TOUCHINGOBJECTMENU"
+      ]
+    },
+    "sound_play": {
+      "count": 1,
+      "inputs": [
+        "SOUND_MENU"
+      ],
+      "fields": []
+    },
+    "sound_sounds_menu": {
+      "count": 1,
+      "inputs": [],
+      "fields": [
+        "SOUND_MENU"
+      ]
+    }
+  },
+  "knownShadowMenuInputs": {
+    "control_create_clone_of": {
+      "input": "CLONE_OPTION",
+      "menuOpcode": "control_create_clone_of_menu"
+    },
+    "event_broadcast": {
+      "input": "BROADCAST_INPUT",
+      "menuOpcode": "event_broadcast_menu"
+    },
+    "event_broadcastandwait": {
+      "input": "BROADCAST_INPUT",
+      "menuOpcode": "event_broadcast_menu"
+    },
+    "looks_switchcostumeto": {
+      "input": "COSTUME",
+      "menuOpcode": "looks_costume"
+    },
+    "looks_switchbackdropto": {
+      "input": "BACKDROP",
+      "menuOpcode": "looks_backdrops"
+    },
+    "looks_switchbackdroptoandwait": {
+      "input": "BACKDROP",
+      "menuOpcode": "looks_backdrops"
+    },
+    "motion_goto": {
+      "input": "TO",
+      "menuOpcode": "motion_goto_menu"
+    },
+    "motion_glideto": {
+      "input": "TO",
+      "menuOpcode": "motion_glideto_menu"
+    },
+    "motion_pointtowards": {
+      "input": "TOWARDS",
+      "menuOpcode": "motion_pointtowards_menu"
+    },
+    "music_playDrumForBeats": {
+      "input": "DRUM",
+      "menuOpcode": "music_menu_DRUM"
+    },
+    "music_setInstrument": {
+      "input": "INSTRUMENT",
+      "menuOpcode": "music_menu_INSTRUMENT"
+    },
+    "sensing_keypressed": {
+      "input": "KEY_OPTION",
+      "menuOpcode": "sensing_keyoptions"
+    },
+    "sensing_touchingobject": {
+      "input": "TOUCHINGOBJECTMENU",
+      "menuOpcode": "sensing_touchingobjectmenu"
+    },
+    "sensing_distanceto": {
+      "input": "DISTANCETOMENU",
+      "menuOpcode": "sensing_distancetomenu"
+    },
+    "sensing_of": {
+      "input": "OBJECT",
+      "menuOpcode": "sensing_of_object_menu"
+    },
+    "sound_play": {
+      "input": "SOUND_MENU",
+      "menuOpcode": "sound_sounds_menu"
+    },
+    "sound_playuntildone": {
+      "input": "SOUND_MENU",
+      "menuOpcode": "sound_sounds_menu"
+    },
+    "videoSensing_videoOn": {
+      "inputs": {
+        "ATTRIBUTE": "videoSensing_menu_ATTRIBUTE",
+        "SUBJECT": "videoSensing_menu_SUBJECT"
+      }
+    },
+    "videoSensing_videoToggle": {
+      "input": "VIDEO_STATE",
+      "menuOpcode": "videoSensing_menu_VIDEO_STATE"
+    }
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "targets": [
+    {
+      "isStage": true,
+      "name": "Stage",
+      "variables": {},
+      "lists": {},
+      "broadcasts": {},
+      "blocks": {},
+      "comments": {},
+      "currentCostume": 0,
+      "costumes": [
+        {
+          "assetId": "57900a30677da256b91c26043f332389",
+          "name": "背景1",
+          "bitmapResolution": 1,
+          "md5ext": "57900a30677da256b91c26043f332389.svg",
+          "dataFormat": "svg",
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ],
+      "sounds": [],
+      "volume": 100,
+      "layerOrder": 0,
+      "tempo": 60,
+      "videoTransparency": 50,
+      "videoState": "on",
+      "textToSpeechLanguage": null
+    },
+    {
+      "isStage": false,
+      "name": "小球",
+      "variables": {
+        "var_步数": [
+          "步数",
+          0
+        ]
+      },
+      "lists": {},
+      "broadcasts": {},
+      "blocks": {
+        "plan_event-whenflagclicked_0001": {
+          "opcode": "event_whenflagclicked",
+          "next": "plan_data-setvariableto_0002",
+          "parent": null,
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 80,
+          "y": 80
+        },
+        "plan_data-setvariableto_0002": {
+          "opcode": "data_setvariableto",
+          "next": "plan_looks-sayforsecs_0003",
+          "parent": "plan_event-whenflagclicked_0001",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                4,
+                "0"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "步数",
+              "var_步数"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "plan_looks-sayforsecs_0003": {
+          "opcode": "looks_sayforsecs",
+          "next": "plan_control-repeat_0008",
+          "parent": "plan_data-setvariableto_0002",
+          "inputs": {
+            "MESSAGE": [
+              1,
+              [
+                10,
+                "开始移动"
+              ]
+            ],
+            "SECS": [
+              1,
+              [
+                4,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "plan_motion-movesteps_0004": {
+          "opcode": "motion_movesteps",
+          "next": "plan_motion-turnright_0005",
+          "parent": "plan_control-repeat_0008",
+          "inputs": {
+            "STEPS": [
+              1,
+              [
+                4,
+                "10"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "plan_motion-turnright_0005": {
+          "opcode": "motion_turnright",
+          "next": "plan_data-changevariableby_0006",
+          "parent": "plan_motion-movesteps_0004",
+          "inputs": {
+            "DEGREES": [
+              1,
+              [
+                4,
+                "15"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "plan_data-changevariableby_0006": {
+          "opcode": "data_changevariableby",
+          "next": "plan_control-wait_0007",
+          "parent": "plan_motion-turnright_0005",
+          "inputs": {
+            "VALUE": [
+              1,
+              [
+                4,
+                "1"
+              ]
+            ]
+          },
+          "fields": {
+            "VARIABLE": [
+              "步数",
+              "var_步数"
+            ]
+          },
+          "shadow": false,
+          "topLevel": false
+        },
+        "plan_control-wait_0007": {
+          "opcode": "control_wait",
+          "next": null,
+          "parent": "plan_data-changevariableby_0006",
+          "inputs": {
+            "DURATION": [
+              1,
+              [
+                4,
+                "0.2"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "plan_control-repeat_0008": {
+          "opcode": "control_repeat",
+          "next": "plan_looks-sayforsecs_0009",
+          "parent": "plan_looks-sayforsecs_0003",
+          "inputs": {
+            "SUBSTACK": [
+              2,
+              "plan_motion-movesteps_0004"
+            ],
+            "TIMES": [
+              1,
+              [
+                4,
+                "5"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        },
+        "plan_looks-sayforsecs_0009": {
+          "opcode": "looks_sayforsecs",
+          "next": null,
+          "parent": "plan_control-repeat_0008",
+          "inputs": {
+            "MESSAGE": [
+              1,
+              [
+                10,
+                "完成"
+              ]
+            ],
+            "SECS": [
+              1,
+              [
+                4,
+                "1"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        }
+      },
+      "comments": {},
+      "currentCostume": 0,
+      "costumes": [
+        {
+          "assetId": "4af20b3e14038d69abcc22fe07468899",
+          "name": "小球",
+          "bitmapResolution": 1,
+          "md5ext": "4af20b3e14038d69abcc22fe07468899.svg",
+          "dataFormat": "svg",
+          "rotationCenterX": 48,
+          "rotationCenterY": 48
+        }
+      ],
+      "sounds": [],
+      "volume": 100,
+      "layerOrder": 1,
+      "visible": true,
+      "x": 0,
+      "y": 0,
+      "size": 100,
+      "direction": 90,
+      "draggable": false,
+      "rotationStyle": "all around"
+    }
+  ],
+  "monitors": [],
+  "extensions": [],
+  "meta": {
+    "semver": "3.0.0",
+    "vm": "0.2.0",
+    "agent": "scraino-sb3-generator-plan"
+  }
+}
